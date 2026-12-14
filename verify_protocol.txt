@@ -1,0 +1,2 @@
+n = 3 characters 15 inputs 30 conditional PPT tests 60 passed
+n = 4 characters 63 inputs 126 conditional PPT tests 252 passed

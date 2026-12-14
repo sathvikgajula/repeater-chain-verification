@@ -1,0 +1,5 @@
+Events per basis: [240 144 157]  anti-correlated: [196 118 130]
+W3 = 2.464136589, standard error = 0.050579753, excess/SE = 9.176332
+Singlet overlap from W3 = 0.732068294 (not a tomography fit)
+Numerical maximizing correlations: [0.76171293 0.60671708 0.63156999]
+Binomial tail = 2.9684015e-15, one-sided Gaussian equivalent = 7.805283

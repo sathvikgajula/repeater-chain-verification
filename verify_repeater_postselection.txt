@@ -1,0 +1,24 @@
+rho
+PASS: unit trace, 32 positive blocks, all three full pair marginals.
+sigma
+PASS: unit trace, 32 positive blocks, all three full pair marginals.
+Theorem 2 interval 65/128 37/64
+00 00  sign +1  probability 13/192  rho 31/64  sigma 451/832
+00 01  sign -1  probability 11/192  rho 467/704  sigma 419/704
+00 10  sign +1  probability 13/192  rho 31/64  sigma 451/832
+00 11  sign -1  probability 11/192  rho 467/704  sigma 419/704
+01 00  sign +1  probability 13/192  rho 31/64  sigma 451/832
+01 01  sign -1  probability 11/192  rho 467/704  sigma 419/704
+01 10  sign +1  probability 13/192  rho 31/64  sigma 451/832
+01 11  sign -1  probability 11/192  rho 467/704  sigma 419/704
+10 00  sign -1  probability 11/192  rho 467/704  sigma 419/704
+10 01  sign +1  probability 13/192  rho 31/64  sigma 451/832
+10 10  sign -1  probability 11/192  rho 467/704  sigma 419/704
+10 11  sign +1  probability 13/192  rho 31/64  sigma 451/832
+11 00  sign -1  probability 11/192  rho 467/704  sigma 419/704
+11 01  sign +1  probability 13/192  rho 31/64  sigma 451/832
+11 10  sign -1  probability 11/192  rho 467/704  sigma 419/704
+11 11  sign +1  probability 13/192  rho 31/64  sigma 451/832
+PASS: sign +1, probability 13/24, rho corrected state W_(31/64)
+PASS: sign -1, probability 11/24, rho corrected state W_(467/704)
+PASS: all 16 outcomes combined give W_(145/256).
