@@ -39,9 +39,12 @@ The main certificates average all corrected outcomes. Postselection tests concer
 
 ## Lean
 
-With Elan installed, the lean-toolchain file selects the pinned version. No Mathlib dependency is required.
+Install Elan and Python 3. Run `bash run_lean.sh` from a clean checkout. The first two files use Lean's default imports. The last requires Mathlib. Both releases are pinned to v4.37.0-rc2. The script writes compiler output under `build/` and checks every public theorem's transitive axiom report with `audit.py`.
 
-    lean Repeater.lean > lean.log
-    python audit.py Repeater.lean lean.log
+| Source | Public theorems | Scope |
+| --- | ---: | --- |
+| [Repeater.lean](Repeater.lean) | 10 | Counting inequalities, integer mixtures and four finite witnesses |
+| [RepeaterCore.lean](RepeaterCore.lean) | 36 | Bell-label parity, cleared moment bounds, fixed-count color profiles, ordered-pair tables, discrete Abel summation, acceptance bounds and the 13/16 split |
+| [Network.lean](Network.lean) | 23 | Bounds for real weights, the two calibration regimes, endpoint arithmetic, score and CHSH identities, a subset inequality and selection bounds |
 
-The ten declarations cover counting inequalities, integer-weighted mixtures and four example certificates. They do not formalize the quantum reduction, all extremal constructions, measurement-score derivations, outcome selection, or statistical inference. The code and tests were developed with assistance from OpenAI ChatGPT.
+The count of 69 includes overlapping results and auxiliary lemmas. The list does not constitute an end-to-end formalization. In particular, the quantum reduction, general attainability proofs, entropy argument and conditional output states require the mathematical arguments in the paper. The audit allows only propext, Classical.choice and Quot.sound. The code and tests were developed with assistance from OpenAI ChatGPT.
