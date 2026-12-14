@@ -1,0 +1,4 @@
+1632 exact pair and length cases for both local scores
+21824 full words of lengths 3 to 7 checked against the counting bounds
+918 pair and length cases distinguish the omitted-factor formula
+408 product distributions and all four length-three readouts passed

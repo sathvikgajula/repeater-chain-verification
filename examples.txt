@@ -1,0 +1,9 @@
+3 4/5 lower 12/25 all 16 ordered probabilities exact
+3 4/5 upper 14/25 all 16 ordered probabilities exact
+3 9/10 lower 18/25 all 16 ordered probabilities exact
+3 9/10 upper 37/50 all 16 ordered probabilities exact
+16 9/10 lower 0 all 16 ordered probabilities exact
+16 9/10 upper 1 all 16 ordered probabilities exact
+31 19/20 lower 0 all 16 ordered probabilities exact
+31 19/20 upper 1 all 16 ordered probabilities exact
+Path counts by length [('1', 7), ('2', 10), ('3', 14), ('4', 10), ('5', 8)]

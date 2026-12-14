@@ -1,0 +1,7 @@
+Independent Bell-basis operator checks
+2 maximum absolute entry residual 8.881784197001252e-16
+3 maximum absolute entry residual 9.992007221626409e-16
+4 maximum absolute entry residual 1.6653345369377348e-15
+84 exact witnesses; 112 LP endpoints; max absolute difference 2.3314683517128287e-15
+24 paired sensitivity cases passed.
+Three links at 0.9: (Fraction(18, 25), Fraction(1661, 2250), Fraction(37, 50))

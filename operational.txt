@@ -1,0 +1,5 @@
+Exact pair scores: 16 label pairs. Exact bounds and direct scores: 64 triples.
+306 rational noisy extremizers passed.
+Three links 4/5 12/25 614/1125 14/25
+Three links 9/10 18/25 1661/2250 37/50
+Individual path scenarios: 49 threshold disagreements: 14

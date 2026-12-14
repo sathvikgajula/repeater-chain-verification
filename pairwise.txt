@@ -1,0 +1,3 @@
+Exact endpoint constructions, including repeated boundaries: 11394
+tiny 46 LP endpoints. Max absolute deviation 4.551914400963142e-15
+agg 286 LP endpoints. Max absolute deviation 2.220446049250313e-16
