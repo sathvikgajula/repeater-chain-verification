@@ -24,8 +24,11 @@ The corresponding reference outputs are checks.txt, pairwise.txt, operational.tx
 
 ## Outcome selection and additional checks
 
-Run `bash run_checks.sh` to regenerate all ten Python checks and their outputs, including the five below. The script overwrites local outputs. NumPy and SciPy handle numerical optimization and matrix checks. SymPy supplies exact matrix arithmetic. Each additional script has a matching .txt transcript.
+Run `bash run_checks.sh` to regenerate all thirteen Python checks and their outputs, including the eight below. The script overwrites local outputs. NumPy and SciPy handle numerical optimization and matrix checks. SymPy supplies exact matrix arithmetic. Each additional script has a matching .txt transcript.
 
+- `verify_calibration.py` constructs noisy endpoint laws with rational arithmetic at lengths through 1,000. It also solves linear programs over full words at 3, 4 and 5 links. Every pair and single-link distribution there has its own absolute-deviation variables.
+- `verify_selection_edges.py` checks the character construction directly in the input product Bell basis. For each nontrivial character at three and four links it checks all two-link reductions and every corrected measurement outcome, including the phase cancellation on unchanged links. It tests strict excursions for two choices of filter and both bounds, and a rational three-link crossing.
+- `verify_resources.py` checks the CHSH expressions, measurement inequalities for relative entropy, product cases and retention bounds with deterministic random seeds.
 - `verify_filters.py` projects six-qubit Pauli perturbations exactly for every nontrivial character and all 16 swap records. It checks all 65,534 nonempty proper subsets of records and the Pauli support argument at lengths 3 through 8.
 - `verify_protocol.py` tests physical density matrices at three and four links, including bilateral dephasing, two acceptance rules per character and the partial-transpose spectra of the retained states. The deterministic rule keeps the positive records. The randomized rule also keeps a quarter of negative records in expectation.
 - `verify_repeater_postselection.py` constructs both rational six-qubit inputs at f = 13/16. It verifies positivity, all pair marginals, each corrected output matrix and its probability, and the separable decomposition for the positive-sign group.

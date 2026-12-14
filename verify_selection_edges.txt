@@ -1,0 +1,3 @@
+Exact crossing for f = 809017/1000000 L = 250000006289/500000000000 selected overlaps 312472543173354503657/625000000000000000000 312535043173354503657/625000000000000000000
+n = 3 exact character perturbations 15 record projections 240 numerical excursions 60
+n = 4 exact character perturbations 63 record projections 4032 numerical excursions 252

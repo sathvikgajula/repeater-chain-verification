@@ -1,0 +1,5 @@
+CHSH checks on 101 isotropic and 101 perturbed states
+CHSH overlap threshold 0.7803300859, three-link input 0.9228038666
+Relative entropy at 0.72 = 0.1445491894 bits
+48 subset and tilted entropy checks with up to four pairs, plus product equalities
+500 acceptance bounds for nonuniform records

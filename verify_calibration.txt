@@ -1,0 +1,2 @@
+18660 exact noisy endpoint constructions including coincident and clipped endpoints
+180 full-word LP endpoints with individual single-link and pair TV constraints within 1e-8

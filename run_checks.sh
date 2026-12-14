@@ -8,7 +8,7 @@ for pair in verify:checks pairwise:pairwise operational:operational scores:score
     python "${pair%:*}.py" > "${pair#*:}.txt"
     cat "${pair#*:}.txt"
 done
-for script in verify_filters verify_protocol verify_repeater_postselection check_swap_witness verify_parity; do
+for script in verify_filters verify_protocol verify_repeater_postselection check_swap_witness verify_parity verify_calibration verify_selection_edges verify_resources; do
     python "$script.py" > "$script.txt"
     cat "$script.txt"
 done
